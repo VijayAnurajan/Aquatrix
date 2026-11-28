@@ -1,0 +1,16 @@
+.hero-img {
+  width: 100%;
+  height: auto;
+  max-height: 600px;
+  object-fit: cover;
+  display: block;
+}
+
+.navbar-brand img {
+  height: 60px;
+  width: 70px;
+}
+
+.icon-color {
+  color: #072c4f;
+}

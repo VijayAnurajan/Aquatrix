@@ -1,0 +1,117 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+.challenges-section {
+  padding: 60px 20px;
+  background: #f8f9fa;
+}
+
+.challenges-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.challenges-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #072c4f;
+  margin-bottom: 40px;
+}
+
+.challenges-cards-row {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  overflow: visible;
+}
+
+.challenges-card-item {
+  position: relative;
+  background: #fff;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: calc(25% - 15px); /* 4 cards in a row with gap */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.challenges-card-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  z-index: 2;
+  border-color: gold;
+}
+
+.challenges-card-icon {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.challenges-card-item:hover .challenges-card-icon {
+  transform: scale(1.1);
+}
+
+.challenges-card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #072c4f;
+  margin-bottom: 10px;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.challenges-card-item:hover .challenges-card-title {
+  color: #708238;
+}
+
+.challenges-card-desc {
+  font-size: 1rem;
+  color: #555;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+@media (max-width: 1200px) {
+  .challenges-card-item {
+    width: calc(33.33% - 15px); /* 3 per row */
+  }
+}
+
+@media (max-width: 991px) {
+  .challenges-card-item {
+    width: calc(50% - 10px); /* 2 per row */
+  }
+}
+
+@media (max-width: 480px) {
+  .challenges-heading {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+  }
+  .challenges-card-item {
+    width: 100%; /* 1 per row */
+    padding: 15px;
+  }
+  .challenges-card-icon {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+  }
+  .challenges-card-title {
+    font-size: 1.1rem;
+  }
+  .challenges-card-desc {
+    font-size: 0.9rem;
+  }
+}
